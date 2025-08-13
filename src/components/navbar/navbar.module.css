@@ -1,0 +1,53 @@
+.navbar {
+    position: absolute;
+    top: 0;
+    padding: 22px;
+    height: 100vh;
+    z-index: 50;
+    transition: 300ms ease-out right;
+    background-color: #fff;
+    /* outline: 1px solid red; */
+}
+
+.navbarOpen {
+    right: 0px;
+}
+
+.navbarClose {
+    right: -262px;
+}
+
+.closeIcon {
+    display: block;
+    margin-left: auto;
+}
+
+.navlist {
+    list-style: none;
+    margin: 0;
+    padding: 10px 13px 0;
+}
+
+.navItemLogo {
+    margin-bottom: 39px;
+}
+
+.navItem {
+    margin-bottom: 31px;
+}
+
+.navItem a {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25);
+    z-index: 10;
+}

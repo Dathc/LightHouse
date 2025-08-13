@@ -1,0 +1,14 @@
+.header {
+    padding: 20px 22px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    max-width: 412px;
+    margin: 0 auto;
+    /* outline: 1px solid red; */
+}
+
+.headerIcons {
+    display: flex;
+    gap: 12px;
+}

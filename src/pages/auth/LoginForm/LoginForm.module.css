@@ -1,0 +1,53 @@
+.loginForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    padding-top: 20px;
+}
+
+.loginField input {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 2px 2px 0 rgba(0, 32, 51, 0.02), 0 2px 8px 0 rgba(0, 32, 51, 0.16);
+}
+
+.loginField input:focus-visible {
+    outline: 1px solid var(--main-blue);
+}
+
+.forgotPasswordWrapper {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.forgotPasswordLink {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--main-blue);
+}
+
+.forgotPasswordLink:hover {
+    text-decoration: underline;
+}
+
+.button {
+    border: none;
+    border-radius: 8px;
+    padding: 16px 18px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.buttonActive {
+    background-color: var(--main-blue);
+    color: #fff;
+    cursor: pointer;
+}
+
+.buttonDisabled {
+    background-color: var(--superlight-grey);
+    color: var(--dark-grey);
+}
